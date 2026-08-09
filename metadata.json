@@ -1,0 +1,6 @@
+{
+  "name": "SyncRoom Music",
+  "description": "Real-time synchronized multi-device audio music player with host control, real-time sync, playlist management, and chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
